@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Advisor (Gemini)</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+  <h1>Career Advisor (Gemini)</h1>
+
+  <!-- Quick Chat -->
+  <section class="section" id="quick-chat">
+    <h2>Quick Chat</h2>
+    <input type="text" id="chatInput" placeholder="Enter your goal (e.g., I want to become a Cloud Architect)">
+    <button onclick="sendChat()">Ask AI</button>
+    <div class="response-box" id="chatResponse">AI response will appear here...</div>
+  </section>
+
+  <!-- Skill Analyzer -->
+  <section class="section" id="skill-analyzer">
+    <h2>Skill Analyzer</h2>
+    <input type="text" id="skillsInput" placeholder="Enter your skills (comma separated)">
+    <input type="text" id="interestsInput" placeholder="Enter your interests (comma separated)">
+    <input type="text" id="goalInput" placeholder="Enter your goal">
+    <button onclick="analyzeSkills()">Analyze Skills</button>
+    <div class="response-box" id="skillsResponse">Skill analysis will appear here...</div>
+    <div id="skillBars"></div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
